@@ -166,7 +166,7 @@ venv\Scripts\activate          # Windows
 pip install -r requirements.txt
 
 # 4. Run the Streamlit app
-streamlit run app.py
+streamlit run shoppers.py
 ```
 
 The app opens in your browser at **http://localhost:8501**.
@@ -175,7 +175,7 @@ The app opens in your browser at **http://localhost:8501**.
 - **Product Recommendation:** type a product name (e.g. `WHITE HANGING HEART T-LIGHT HOLDER`) and click **Get Recommendations**
 - **Customer Segmentation:** enter Recency (days), Frequency (number of purchases) and Monetary (total spend), then click **Predict Cluster**
 
-> Make sure `rfm_model.pkl`, `cluster_labels.pkl` and `product_recs.pkl` are in the same folder as `app.py`.
+> Make sure `rfm_model.pkl`, `cluster_labels.pkl` and `product_recs.pkl` are in the same folder as `shoppers.py`.
 
 **To re-run the notebook:** open `shoppers-spectrum-tgayathri.ipynb` in Kaggle, Colab or Jupyter and run all cells. The dataset downloads automatically with `gdown`.
 
@@ -201,4 +201,4 @@ The app opens in your browser at **http://localhost:8501**.
 ## 👤 Author
 
 T Gayathri
-[LinkedIn](<your-linkedin-url>) · [GitHub](<your-github-url>) · [Kaggle Notebook](<your-kaggle-notebook-url>)
+[LinkedIn]www.linkedin.com/in/gayathri-t-59bb8138a · [GitHub](<your-github-url>) · [Kaggle Notebook]https://www.kaggle.com/code/flowerbot/shoppers-spectrum-tgayathri
